@@ -1,4 +1,4 @@
-<h1 style="text-align: center;"> Hi 👋, I'm Abdul Khadir </h1>
+<h1 style="text-align: center;"> Hi 👋, My Name is Abdul Khadir </h1>
 
 **I'm an aspiring Data Engineer focusing on building strong fundamentals and practical, production-oriented skills.**
 **My learning journey started with programming and data fundamentals and has progressed into modern Data Engineering technologies including PySpark, Databricks, Apache Airflow, Docker, AWS, and cloud data platforms.**
